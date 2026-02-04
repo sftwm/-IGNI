@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$IGNI - The Ignite Meme Narrative</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <script defer src="index.js"></script>
+</head>
+<body>
+    <!-- Floating Background Elements -->
+    <div class="floating-elements">
+        <div class="floating-element" style="top: 10%; left: 5%; animation-delay: 0s;">✦</div>
+        <div class="floating-element" style="top: 20%; right: 10%; animation-delay: 5s;">⚡</div>
+        <div class="floating-element" style="top: 40%; left: 15%; animation-delay: 10s;">🔥</div>
+        <div class="floating-element" style="top: 60%; right: 20%; animation-delay: 15s;">$</div>
+        <div class="floating-element" style="top: 80%; left: 25%; animation-delay: 20s;">✦</div>
+        <div class="floating-element" style="top: 30%; right: 30%; animation-delay: 25s;">⚡</div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <div>
+                <div class="logo">$IGNI</div>
+            </div>
+            
+            <div class="nav-links">
+                <a href="#home">HOME</a>
+                <a href="#chart">LIVE CHART</a>
+                <a href="#tokenomics">TOKENOMICS</a>
+                <a href="#utility">UTILITY</a>
+                <a href="#roadmap">ROADMAP</a>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close">
+            <i class="fas fa-times"></i>
+        </button>
+        
+        <div class="mobile-menu-links">
+            <a href="#home">HOME</a>
+            <a href="#chart">LIVE CHART</a>
+            <a href="#tokenomics">TOKENOMICS</a>
+            <a href="#utility">UTILITY</a>
+            <a href="#roadmap">ROADMAP</a>
+        </div>
+    </div>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-spark pulse"></div>
+        <div class="container">
+            <h1>$IGNI</h1>
+            <div class="hero-subtitle">
+                THE IGNITE MEME NARRATIVE
+            </div>
+            <div class="tagline">Digital Mysticism meets Fiery Transformation</div>
+            <div class="hero-description">
+                $IGNI comes from "ignite" the moment before something goes viral. Not the explosion. The "spark". 
+                In meme culture, the real power isn't in the trend everyone sees. It's in the first post, the first reaction, 
+                the first joke that sets everything in motion. $IGNI represents that exact moment: when a meme is still raw, 
+                early, and full of potential!
+            </div>
+            <button class="btn pulse" id="sparkBtn">
+                BUY $IGNI
+            </button>
+        </div>
+    </section>
+    
+    <div class="divider"></div>
+    
+    <!-- Quote Section -->
+    <section class="quote-section">
+        <div class="container">
+            <div class="quote-text">
+                "Memes don't start big. They start with one spark then the internet does the rest."
+            </div>
+            <div class="section-content">
+                While most of the market chases what's already loud, <strong>$IGNI</strong> lives at the origin where humor, 
+                culture, and momentum first collide. It's the catalyst that turns an inside joke into a timeline takeover.
+            </div>
+        </div>
+    </section>
+    
+    <div class="divider"></div>
+    
+    <!-- Live Chart Section -->
+    <section class="chart-section" id="chart">
+        <div class="container">
+            <h2 class="section-title">LIVE CHART</h2>
+            
+            <div class="section-content" style="text-align: center; margin-bottom: 30px; font-size: 24px; color: #FFD700;">
+                Real-time $IGNI Market Data
+            </div>
+            
+            <div class="chart-container">
+                <div class="chart-header">
+                    <div>
+                        <div class="chart-title">$IGNI / SOL Live Chart</div>
+                        <div class="chart-subtitle">Powered by DexScreener • Updates in real-time</div>
+                    </div>
+                    <div class="chart-theme-toggle">
+                        <button class="theme-btn active" id="darkThemeBtn">Dark</button>
+                        <button class="theme-btn" id="lightThemeBtn">Light</button>
+                    </div>
+                </div>
+                
+                <div class="chart-iframe-container">
+                    <!-- DexScreener Embed - Dark Theme by Default -->
+                    <iframe 
+                        class="chart-iframe" 
+                        id="dexChart"
+                        src="https://dexscreener.com/solana/?embed=1&theme=dark&chartInterval=1h&chartType=basic"
+                        title="DexScreener Live Chart"
+                        allow="clipboard-write"
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+            
+            <div class="chart-actions">
+                <a href="https://dexscreener.com/" target="_blank" class="btn btn-chart">
+                    <i class="fas fa-external-link-alt"></i> OPEN DEXSCREENER
+                </a>
+                <a href="#" class="btn btn-chart">
+                    <i class="fas fa-shopping-cart"></i> BUY $IGNI
+                </a>
+                <a href="#" class="btn btn-chart">
+                    <i class="fas fa-chart-line"></i> TRADING VIEW
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <div class="divider"></div>
+    
+    <!-- Vision & Philosophy Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">VISION & PHILOSOPHY</h2>
+            
+            <div class="section-content">
+                <p>The vision of $IGNI is to establish a meme ecosystem where culture, identity, and utility evolve together.</p>
+                <p style="margin-top: 20px;">Traditional meme tokens rely purely on speculation. $IGNI introduces a progressive model where utility grows alongside community adoption.</p>
+            </div>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3 class="feature-title">Cultural Authenticity</h3>
+                    <p class="feature-description">
+                        Over artificial hype. $IGNI embodies early momentum, cultural relevance, and community-driven expansion.
+                    </p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="feature-title">Progressive Utility</h3>
+                    <p class="feature-description">
+                        Rather than forced complexity. Functionality expands as the ecosystem grows through phased development.
+                    </p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="feature-title">Transparency</h3>
+                    <p class="feature-description">
+                        In token economics and governance. All allocations are verifiable on-chain with no hidden wallets.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Tokenomics Section -->
+    <section class="section" id="tokenomics" style="background: rgba(255, 69, 0, 0.03);">
+        <div class="container">
+            <h2 class="section-title">TOKENOMICS</h2>
+            
+            <div class="section-content" style="text-align: center; margin-bottom: 30px; font-size: 24px; color: #FFD700;">
+                Designed with simplicity and transparency at its core
+            </div>
+            
+            <div class="supply-display">900,000,000</div>
+            <p style="text-align: center; color: #aaa; margin-bottom: 40px; font-weight: 500;">Total Supply</p>
+            
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-number">80%</div>
+                    <div class="stat-label">Community & Public</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">10%</div>
+                    <div class="stat-label">Liquidity</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">7%</div>
+                    <div class="stat-label">Ecosystem</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">3%</div>
+                    <div class="stat-label">Partnerships</div>
+                </div>
+            </div>
+            
+            <div class="tokenomics-grid">
+                <div class="token-card">
+                    <h3 class="token-title">Token Details</h3>
+                    <div class="token-detail">
+                        <span class="token-label">Token Name:</span>
+                        <span class="token-value">IGNITE</span>
+                    </div>
+                    <div class="token-detail">
+                        <span class="token-label">Ticker:</span>
+                        <span class="token-value">$IGNI</span>
+                    </div>
+                    <div class="token-detail">
+                        <span class="token-label">Network:</span>
+                        <span class="token-value">Solana</span>
+                    </div>
+                    <div class="token-detail">
+                        <span class="token-label">Token Standard:</span>
+                        <span class="token-value">SPL</span>
+                    </div>
+                    <div class="token-detail">
+                        <span class="token-label">Launch:</span>
+                        <span class="token-value">Fair Launch</span>
+                    </div>
+                </div>
+                
+                <div class="token-card">
+                    <h3 class="token-title">Distribution</h3>
+                    <div class="token-detail">
+                        <span class="token-label">Community & Public Market:</span>
+                        <span class="token-value">80%</span>
+                    </div>
+                    <div class="token-detail">
+                        <span class="token-label">Liquidity & Market Stability:</span>
+                        <span class="token-value">10%</span>
+                    </div>
+                    <div class="token-detail">
+                        <span class="token-label">Ecosystem Development:</span>
+                        <span class="token-value">7%</span>
+                    </div>
+                    <div class="token-detail">
+                        <span class="token-label">Strategic Partnerships:</span>
+                        <span class="token-value">3%</span>
+                    </div>
+                    <div class="token-detail" style="border-bottom: none; margin-top: 20px;">
+                        <span class="token-label" style="color: #FF4500; font-weight: 600;">No Private Sale • No Insider Allocation • No Hidden Wallets</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Utility Framework Section -->
+    <section class="section" id="utility">
+        <div class="container">
+            <h2 class="section-title">UTILITY FRAMEWORK</h2>
+            
+            <div class="section-content" style="text-align: center; margin-bottom: 30px; font-size: 24px; color: #8A2BE2;">
+                Progressive Utility Model — Functionality expands as the ecosystem grows
+            </div>
+            
+            <div class="utility-phases">
+                <div class="phase-card">
+                    <h3 class="phase-title">Phase I: Cultural Utility</h3>
+                    <ul class="phase-list">
+                        <li>Meme Identity Layer</li>
+                        <li>Community Governance Signals</li>
+                        <li>Creator Recognition System</li>
+                        <li>Live at Launch</li>
+                    </ul>
+                </div>
+                
+                <div class="phase-card">
+                    <h3 class="phase-title">Phase II: Functional Utility</h3>
+                    <ul class="phase-list">
+                        <li>Spark Hub (Community Platform)</li>
+                        <li>Ignition Points (Reputation System)</li>
+                        <li>Meme-to-Token Experiments</li>
+                        <li>Near-Term Development</li>
+                    </ul>
+                </div>
+                
+                <div class="phase-card">
+                    <h3 class="phase-title">Phase III: Ecosystem Utility</h3>
+                    <ul class="phase-list">
+                        <li>$IGNI Access Layer</li>
+                        <li>Cultural Index Mechanism</li>
+                        <li>Partner Integrations</li>
+                        <li>Mid-Term Expansion</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Roadmap Section -->
+    <section class="section" id="roadmap" style="background: rgba(138, 43, 226, 0.03);">
+        <div class="container">
+            <h2 class="section-title">ROADMAP</h2>
+            
+            <div class="section-content" style="text-align: center; margin-bottom: 30px; font-size: 24px; color: #FFD700;">
+                The Spark Effect: From Ignition to Legacy
+            </div>
+            
+            <div class="roadmap-container">
+                <div class="roadmap-timeline">
+                    <div class="roadmap-item">
+                        <div class="roadmap-dot"></div>
+                        <div class="roadmap-stage">STAGE 1</div>
+                        <h3 class="roadmap-title">Ignition</h3>
+                        <p class="roadmap-description">Token launch, core narrative deployment, community formation, visual identity & meme framework.</p>
+                    </div>
+                    
+                    <div class="roadmap-item">
+                        <div class="roadmap-dot"></div>
+                        <div class="roadmap-stage">STAGE 2</div>
+                        <h3 class="roadmap-title">Momentum</h3>
+                        <p class="roadmap-description">Spark Hub prototype, creator reward mechanisms, strategic community partnerships.</p>
+                    </div>
+                    
+                    <div class="roadmap-item">
+                        <div class="roadmap-dot"></div>
+                        <div class="roadmap-stage">STAGE 3</div>
+                        <h3 class="roadmap-title">Expansion</h3>
+                        <p class="roadmap-description">Utility integrations, reputation system rollout, cross-community collaborations.</p>
+                    </div>
+                    
+                    <div class="roadmap-item">
+                        <div class="roadmap-dot"></div>
+                        <div class="roadmap-stage">STAGE 4</div>
+                        <h3 class="roadmap-title">Legacy</h3>
+                        <p class="roadmap-description">Governance evolution, meme infrastructure development, cultural index deployment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Join Section -->
+    <section class="section" id="join">
+        <div class="container" style="text-align: center;">
+            <h2 class="section-title">JOIN THE MOVEMENT</h2>
+            <div class="section-content" style="margin-bottom: 40px;">
+                $IGNI is fundamentally community-driven. The project's success depends not on centralized authority, 
+                but on collective creativity, cultural relevance, and sustained participation.
+            </div>
+            <button class="btn btn-spark">
+                BE THE SPARK
+            </button>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">$IGNI</div>
+            <p class="footer-text">
+                $IGNI represents the origin point of momentum — the spark before virality of the movement. 
+                By combining meme culture with progressive utility and transparent design, $IGNI seeks to establish 
+                a new category of meme assets: culturally meaningful, structurally sound, and community-powered.
+            </p>
+            
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-discord"></i></a>
+            </div>
+            
+            <div class="risk-disclosure">
+                $IGNI acknowledges the inherent volatility of meme assets. Key risks include: Market volatility, 
+                liquidity fluctuations, narrative fatigue, and regulatory uncertainty. The project commits to 
+                transparency in communication, token economics, and ecosystem development.
+            </div>
+            
+        </div>
+    </footer>
+</body>
+</html>
